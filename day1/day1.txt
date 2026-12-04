@@ -1,0 +1,30 @@
+Browser Js                        NodeJs
+------------------------------------------
+1. Document.                   1. No document concept
+2. window .                    2. No window concept
+3. Cookie                      3. No cookie concept
+4. offline storage             4. No offline storage
+
+5. No file system              5. Support file system
+6. Database Interaction( no)    6. Interact With Database
+7. use for develop Client Ap/ui  7. server side app/Backend side
+
+
+node Js
+======
+NOde js - FrontEnd Development - It act as RUntime environment in FrontEnd. - It also act like server - Software
+Node Js - Backend Development - Programming Language - FS<OS<HTTP<URL module
+
+
+
+Variables
+==========
+Declears Variables: 
+
+1. Var                         2. let                    3. const
+
+reassignment -yes               reassignment-yes              reassignment-No
+initialization-not              initialization-not            initialization-yes
+since Begining                   ES-6   2015                  ES-6 2015
+can be redeclared                cann't be redeclared          cann't be redeclared
+global/function                  global/function/block         global/function/block

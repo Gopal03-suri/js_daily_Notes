@@ -1,0 +1,17 @@
+A functions is a block of code/statements designed to performed a particular task.
+1. user defined
+2. pre defined / inbuilt(log,warn,table)
+
+user Defined functions
+==================
+a. function Declaration (Named Function)
+b. function Expression (Anonymous)
+c. self Invoked (IIFE) - Immediately Invoked Function Expression
+d. Arrow Function (ES-6)
+
+Regular function = 'this' value is dynamic, it chnges
+                    where,How the function is changed
+
+Arrow Function = 'this ' value is static
+                 this value is decided where the function is decleared                    
+

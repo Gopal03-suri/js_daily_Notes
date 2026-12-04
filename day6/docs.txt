@@ -1,0 +1,29 @@
+
+String
+===================
+
+-It is zero/more characters written insdie quote.
+-var a = 'hello' / "hello"
+
+Strings are created in 2 ways
+
+1.primitive   // var name = 'sachine'
+2. object     // var add = new String('mumbai)
+
+
+==============================
+
+String Methods
+==============
+length;
+toUpperCase()
+toLowerCase()
+charAt()
+charCodeAt()
+concat()
+indexof()
+lastIndexOf()
+includes()
+match()
+replace()
+replaceAll()

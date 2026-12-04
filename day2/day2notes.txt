@@ -1,0 +1,16 @@
+use strict
+
+=================
+
+it is used for execute javascript code in strict mode.
+when strict mode is enabled, mistakes are converted to errors.
+in normal mode tehre are few mistakes which are ignores
+'use strict' should be at the top of the file / top of the function
+
+
+Rules:
+
+1. variable declarations without var/let/const is not allowed
+2. Duplicate parameter is not allowed see strictmode2.js file
+3. we cann't use  delete operator for non deletable things
+4.
