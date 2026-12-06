@@ -73,4 +73,7 @@ for(let ele of arr){
 }
 console.log(obj);
 
+let res1 = employees.forEach((employees) => (employees.sal += 500));
+console.log(res1);
 
+        
