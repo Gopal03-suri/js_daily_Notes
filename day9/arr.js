@@ -76,4 +76,21 @@ console.log(obj);
 let res1 = employees.forEach((employees) => (employees.sal += 500));
 console.log(res1);
 
+
+employees = [{eId: 101, name: "sanjay", sal: 5000, gender: "male" },
+{ eId: 104, name: "reena", sal: 8000, gender: "female" }]
+
+departments = [{ eId: 104, dept: "sales" },
+{ eId: 101, dept: "marketing" }]
+
+let obj1 = [];
+
+  let result = employees.map((emp)=>{
+    let depInfo = departments.find((dept)=>dept.eId==emp.eId)
+  if(depInfo){
+    emp.dept=depInfo.dept;
+  }  
+  return emp;
+  })
+  console.log(result)   
         
