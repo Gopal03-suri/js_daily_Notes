@@ -13,4 +13,5 @@ function flatten(arr){
     return result;
 }
 console.log(flatten(arr1));
-// In JavaScript, flat() is an array method used to convert a nested array into a single-level array by removing nested levels.
+// In JavaScript, 
+// flat() is an array method used to convert a nested array into a single-level array by removing nested levels.
