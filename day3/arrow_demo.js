@@ -7,7 +7,7 @@ let obj = {
         console.log(this);
     },
     mul: ()=>{
-        comsole.log(this.a * this.b);
+        console.log(this.a * this.b);
         console.log(this);
 }
 }
