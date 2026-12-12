@@ -8,6 +8,7 @@ Browser Js                        NodeJs
 5. No file system              5. Support file system
 6. Database Interaction( no)    6. Interact With Database
 7. use for develop Client Ap/ui  7. server side app/Backend side
+8.                                  8. Run time environment for javaScript
 
 
 node Js

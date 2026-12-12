@@ -13,3 +13,12 @@ let sum = function (a){
     }
 }
 sum(2)(3)(4); // 9
+
+let mult = function(e){
+    return function(f){
+        return function(g){
+            console.log(e*f*g);
+        }
+    }
+}
+mult(2)(3)(4);
