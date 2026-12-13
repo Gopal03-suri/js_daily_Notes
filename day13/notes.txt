@@ -45,10 +45,6 @@ console.log(propertyName in obj) (also includes prototype properties)
 console.log(obj.hasOwnProperty(propertyName)) (doesn't includes prototype properties)
 
 
-Object class static functions :
-assign() - Copies properties from one or more source objects to a target object.
-create() - creates a new object, using an existing object as the prototype of the newly
-freeze() - Freezes an object. neither the structure nor values can be changed
 
 
 
